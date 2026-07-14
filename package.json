@@ -1,0 +1,32 @@
+{
+  "name": "viii",
+  "version": "1.0.0",
+  "description": "A tiny, production-ready CLI HTTP client.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "viii": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./dist/index.js",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "http",
+    "cli",
+    "client",
+    "curl",
+    "httpie"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^9.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0"
+  }
+}
